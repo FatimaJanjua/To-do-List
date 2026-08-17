@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tasks — Todo List</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="app">
+  <div class="header">
+    <div class="header-text">
+      <p class="eyebrow">Today's Focus</p>
+      <h1>My Tasks</h1>
+      <p id="dateLine"></p>
+    </div>
+    <div class="ring-wrap">
+      <svg viewBox="0 0 64 64" width="64" height="64">
+        <circle class="ring-bg" cx="32" cy="32" r="26"></circle>
+        <circle class="ring-fg" id="ringFg" cx="32" cy="32" r="26" stroke-dasharray="163.36" stroke-dashoffset="163.36"></circle>
+      </svg>
+      <div class="ring-label" id="ringLabel">0%</div>
+    </div>
+  </div>
+
+  <div class="composer">
+    <input type="text" id="taskInput" placeholder="Add a new task…" maxlength="140" autofocus />
+    <button id="addBtn" aria-label="Add task">＋</button>
+  </div>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="active">Active</button>
+    <button class="filter-btn" data-filter="done">Done</button>
+  </div>
+
+  <ul class="list" id="list"></ul>
+
+  <div class="footer">
+    <span id="countLabel">0 tasks</span>
+    <button class="clear-btn" id="clearDone">Clear completed</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
